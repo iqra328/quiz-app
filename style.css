@@ -1,0 +1,235 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f5f9; 
+  font-family: 'Segoe UI', sans-serif; 
+}
+.form-container {
+  background: rgb(216, 119, 219);
+  padding: 30px;
+  border-radius: 10px; 
+  width: 350px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  text-align: left;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid #830a7d;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px; 
+  cursor: grab;
+}
+form input :hover{
+    color: #350232;
+}
+
+form button {
+  background-color: purple;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #a165d1;
+  cursor: grab;
+}
+
+p {
+  font-size: 14px;
+  margin-top: 15px;
+} 
+
+
+h1{
+    font-style: italic;
+    color: #510558;
+    text-align: center;
+
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-color: #f3e5f5; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+
+.head {
+  text-align: center;
+  color: #350232;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+
+.login-container {
+  border: 5px solid #830a7d;
+  width: 450px;
+  height: 550px;
+  border-radius: 40px;
+  background-color: #a165d1;
+  padding: 30px 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+#loginform input[type="text"],
+#loginform input[type="password"],
+#loginform input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+#loginform label {
+  display: block;
+  text-align: left;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+#loginform button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #5e0075;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#loginform button[type="submit"]:hover {
+  background-color: #4a005c;
+}
+
+#loginform p {
+  margin-top: 15px;
+  text-align: center;
+  color: #fff;
+}
+
+#loginform a {
+  color: #ffd5fa;
+  text-decoration: underline;
+}
+
+
+
+/* quiz form */
+
+
+.app{
+    background-color: blueviolet;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 100px ;
+    padding: 30px;
+}
+.app h1 {
+    font-size: 25px;
+    color: black;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+    font-weight: 600;
+}
+
+.quiz h2{
+    font-size:  18px;
+    color: rgb(15, 17, 15);
+    font-weight: 600;
+}
+
+.btn{
+    background-color: #fff;
+    color: #a165d1;
+    font-weight: 500;
+    padding: 10px ;
+    border: 1px solid #000;
+    text-align: left;
+    border-radius: 4px;
+    margin: 10px 0;
+    cursor: pointer;
+    display: flex;
+    transition: all 0.3s ease;
+}
+
+.btn:hover:not([disabled]) {
+    background-color: #a165d1;
+    color: #fff;
+}
+
+.btn:disabled {
+
+    cursor: no-drop;
+}
+#next-btn{
+    background-color: #4a005c;
+    color: white;
+    font-weight: 500;
+    width: 150px;
+    padding: 10px;
+    margin: 20px auto 0;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+
+}
+
+.correct{
+    background-color: blue;
+    color: black;
+}
+
+.incorrect{
+    background-color: red;
+    color: white;
+}
+
+  #timer {
+      font-size: 20px;
+      font-weight: bold;
+      color: red;
+    }
